@@ -8,10 +8,16 @@
 
 ```
 jarvis-config/
-├── CLAUDE.md          # 자비스 팀 라우팅·페르소나 정의 (자동 로드)
+├── CLAUDE.md              # 자비스 팀 라우팅·페르소나 정의 (자동 로드)
 ├── README.md
+├── .claude/
+│   └── skills/            # HARRISON·EIDON 계열 스킬 (매 세션 자동 로드)
+│       ├── harrison/SKILL.md
+│       ├── spark-agent/ · radar-agent/ · echo-agent/ · boost-agent/
+│       ├── eidon-core/SKILL.md
+│       └── eidon-architecture/ · eidon-memory/ · eidon-ethics/ · eidon-agents/
 ├── memory/
-│   └── MEMORY.md      # 리포 로컬 메모리 인덱스
+│   └── MEMORY.md          # 리포 로컬 메모리 인덱스
 └── .gitignore
 ```
 
@@ -24,9 +30,26 @@ jarvis-config/
 2. 클라우드/웹 Claude Code에서 이 리포(`harry97-bot/jarvis-config`)를 **Default 환경으로 열기**.
    - 비공개 리포이므로 해당 클라우드 환경이 `harry97-bot` 계정으로 **GitHub 인증**돼 있어야 접근 가능.
 3. 세션이 시작되면 `CLAUDE.md`가 자동 로드된다. "자비스"로 호출해 작동 확인.
-4. **(완전체 권장)** HARRISON/EIDON 세부 스킬까지 쓰려면 해당 클라우드 환경에
-   `anthropic-skills` 플러그인이 설치되어 있어야 한다. 미설치 시에도 JARVIS 페르소나·라우팅
-   판단은 `CLAUDE.md`만으로 동작하나, 세부 스킬 호출(spark/radar/echo/boost, eidon-*)은 생략된다.
+4. **HARRISON/EIDON 세부 스킬**(spark/radar/echo/boost, eidon-*)은 이 리포의
+   [`.claude/skills/`](.claude/skills/)에 **직접 동봉**되어 있어, 별도 플러그인 설치 없이
+   **매 세션 자동 로드**된다. (휘발성 클라우드 컨테이너에서도 리포만 클론되면 그대로 적재됨.)
+   - 미설치 환경 대비: 스킬이 없더라도 JARVIS 페르소나·라우팅 판단은 `CLAUDE.md`만으로 동작한다.
+
+### 스킬 설치 방식 (왜 플러그인이 아니라 리포 동봉인가)
+
+클라우드 환경은 **세션마다 컨테이너가 새로 생성**되므로, 로컬처럼 `/plugin install`을
+한 번 해두는 방식은 유지되지 않는다. 따라서 본 리포는 스킬 본문을 `.claude/skills/<name>/SKILL.md`로
+**리포에 커밋해 두는 repo-level skills 방식**을 채택한다 — 클론되는 순간 자동 로드되어 영구 가동된다.
+
+> **마켓플레이스 플러그인 방식을 쓸 경우(참고):** `anthropic-skills`가 별도 GitHub 마켓플레이스
+> 리포로 존재한다면, `.claude/settings.json`에 `extraKnownMarketplaces`와 `enabledPlugins`를
+> 선언해 자동 설치할 수도 있다. 다만 현재 원본 스킬은 로컬 `~/.claude`에만 있고 마켓플레이스가
+> 없으므로, 본 리포는 **동봉 방식**을 표준으로 한다.
+
+> ⚠️ **baseline 안내:** 현재 `.claude/skills/`의 본문은 `CLAUDE.md §5` 정의에서 도출한
+> **작동 골격(baseline)** 이다. 원본(SoT)은 장PD 로컬 `~/.claude`의 스킬이며, 원본 확보 시
+> 각 `SKILL.md`를 대조·보강한다. 특히 `eidon-ethics`(위기 프로토콜)·`eidon-agents`(11개 도메인 명세)는
+> 원본을 우선한다. 자세한 사항은 [`.claude/skills/README.md`](.claude/skills/README.md) 참조.
 
 ## 최초 푸시 (비공개)
 
