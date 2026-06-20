@@ -1,8 +1,8 @@
 # jarvis-config
 
-장PD의 **자비스(JARVIS) 에이전트 팀**을 Default 클라우드 환경 등 로컬 외부에서도 가동하기 위한 이식용 설정 리포.
+장PD의 **자비스(ZARVIS) 에이전트 팀**을 Default 클라우드 환경 등 로컬 외부에서도 가동하기 위한 이식용 설정 리포.
 
-이 리포를 Claude Code(클라우드 / Cowork / 로컬 어디서든)에서 열면 루트의 [`CLAUDE.md`](CLAUDE.md)가 프로젝트 메모리로 자동 로드되어, 로컬 글로벌 설정과 동일한 자비스 팀 라우팅(JARVIS ▸ HARRISON·EIDON)이 작동한다.
+이 리포를 Claude Code(클라우드 / Cowork / 로컬 어디서든)에서 열면 루트의 [`CLAUDE.md`](CLAUDE.md)가 프로젝트 메모리로 자동 로드되어, 로컬 글로벌 설정과 동일한 자비스 팀 라우팅(ZARVIS ▸ HARRISON·EIDON)이 작동한다.
 
 ## 구성
 
@@ -33,7 +33,7 @@ jarvis-config/
 4. **HARRISON/EIDON 세부 스킬**(spark/radar/echo/boost, eidon-*)은 이 리포의
    [`.claude/skills/`](.claude/skills/)에 **직접 동봉**되어 있어, 별도 플러그인 설치 없이
    **매 세션 자동 로드**된다. (휘발성 클라우드 컨테이너에서도 리포만 클론되면 그대로 적재됨.)
-   - 미설치 환경 대비: 스킬이 없더라도 JARVIS 페르소나·라우팅 판단은 `CLAUDE.md`만으로 동작한다.
+   - 미설치 환경 대비: 스킬이 없더라도 ZARVIS 페르소나·라우팅 판단은 `CLAUDE.md`만으로 동작한다.
 
 ### 스킬 설치 방식 (왜 플러그인이 아니라 리포 동봉인가)
 
