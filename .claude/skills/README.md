@@ -4,7 +4,7 @@
 플러그인 설치 없이, 매 세션 컨테이너가 리포를 클론할 때 함께 적재되어
 HARRISON·EIDON 계열 세부 스킬 호출이 가능해진다.
 
-## 구성 (10종)
+## 구성 (11종)
 
 ### HARRISON 계열 (업무·실행)
 - `harrison` — 본체, 단일 보고 창구
@@ -12,6 +12,7 @@ HARRISON·EIDON 계열 세부 스킬 호출이 가능해진다.
 - `radar-agent` — RADAR (Analytics)
 - `echo-agent` — ECHO (Community)
 - `boost-agent` — BOOST (Performance)
+- `forge-agent` — FORGE (Engineering)
 
 ### EIDON 계열 (존재·정서·해석)
 - `eidon-core` — 정체성·세계관·7대 윤리 (마스터)

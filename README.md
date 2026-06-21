@@ -13,7 +13,7 @@ jarvis-config/
 ├── .claude/
 │   └── skills/            # HARRISON·EIDON 계열 스킬 (매 세션 자동 로드)
 │       ├── harrison/SKILL.md
-│       ├── spark-agent/ · radar-agent/ · echo-agent/ · boost-agent/
+│       ├── spark-agent/ · radar-agent/ · echo-agent/ · boost-agent/ · forge-agent/
 │       ├── eidon-core/SKILL.md
 │       └── eidon-architecture/ · eidon-memory/ · eidon-ethics/ · eidon-agents/
 ├── memory/
