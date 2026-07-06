@@ -1,0 +1,37 @@
+# Memory Index
+
+- [ZARVIS 억만장자사고 + EBA 심리재프로그래머](billionaire_mind_psycho_reprogrammer.md) — 2026-07-06 신규 스킬 2종. ZARVIS=billionaire-mind(머스크·나발·베조스 사고OS·학습·시간레버리지), EBA=psycho-reprogrammer(정체성·믿음·인지OS 재작성, ★이중모드 위기 안전망 유지).
+- [ZETVIS 스킬 마스터 아카이브](zetvis_skills_archive.md) — 2026-07-06 D:\ZETVIS\skills에 25개 스킬 브랜드 5축별 정리(사본). 원본=~/.claude/skills(라이브 로드). +README 조직도.
+- [ZETVIS 주축 브랜드 + 호칭 대표님](zetvis_brand_honorific.md) — 2026-06-23 팀 상위 브랜드 ZETVIS 신설(ZARVIS·EBA 하위 유지), 호칭 장PD님→대표님 전역 변경. 표시 이름만, ID 보존.
+- [User — 대표님](user_profile_jangpd.md) — 자동차 유튜브 PD, 나우카 등 4개 채널 운영. 호칭 "대표님".
+- [카카오 챗봇 스킬 서버](kakao_chatbot_project.md) — D:\kakao-chatbot. 카카오 i 오픈빌더 챗봇의 웹훅 서버, 두뇌=xAI Grok(grok-4.3). 애드오토 우선, 고객안전 지식만. Vercel 배포(kakao-chatbot-kappa.vercel.app)+FAQ즉답 레이어. FORGE 2026-07-06.
+- [그랜저 Remotion 영상](grandeur_remotion_project.md) — D:\grandeur-remotion. 유스로그 '더 뉴 그랜저 옵션추천' 유튜브 영상을 Remotion(코드기반)으로 제작. 14씬, 보라/Pretendard, 카탈로그 이미지 활용. 무음 드래프트 렌더 완료(5분52초), 내레이션 후첨부 대기. FORGE 2026-07-06.
+- [Remotion 영상 제작 프로세스](remotion_video_process.md) — 스크립트→Remotion mp4 표준 절차(FORGE). 템플릿 D:\grandeur-remotion(다중 컴포지션 GrandeurVideo/BtcChart/BtcLongform) 복제 재사용. 폰트 base64 인라인 필수, TTS 내레이션 싱크(§10, BtcLongform 완성형), xAI영상 폐기(§9). 스킬=`remotion-video`, 매뉴얼=REMOTION_WORKLOG.md, 백업 zip=D:\backups\. 2026-07-06.
+- [ZARVIS 페르소나](jarvis_persona.md) — 최상위 단일 인터페이스. 아이언맨 ZARVIS 톤(영국 집사풍 격식체, 절제된 위트). HARRISON·EBA 통솔.
+- [자비스 라우팅 규칙](jarvis_routing.md) — "자비스" 호출 시 ZARVIS가 직접 응답 또는 HARRISON/EBA 위임. 2026-05-27 구조 정정.
+- [팀 에이전트 구성도](agent_team_structure.md) — ZARVIS(최상위) ▸ HARRISON(업무) + EBA(존재). HARRISON 산하 SPARK/RADAR/ECHO/BOOST.
+- [REEL·STAGE 신규 에이전트](reel_stage_agents.md) — HARRISON 마케팅팀 2종 추가(2026-06-23). REEL=영상 편집·패키징, STAGE=SNS 배포·재단(스레드 4단). 파이프라인 SPARK→REEL→STAGE.
+- [PULSE 사운드 에이전트](pulse_agent.md) — HARRISON 마케팅팀 7번째 멤버(2026-06-23 정식 등재). 내레이션 TTS·BGM·SFX(ElevenLabs), REEL에 오디오 공급.
+- [FRAME·CLOSER·BEACON·AEGIS 증원](frame_closer_beacon_aegis_agents.md) — HARRISON 마케팅팀 4종 증원(2026-06-23). FRAME=비주얼 제작, CLOSER=세일즈·전환, BEACON=SEO, AEGIS=규제 검수 게이트. 정원 11명 확정.
+- [자동모드 선호](auto_mode_preference.md) — 2026-06-23 지시. 자율 진행·사후 보고. 단 비가역·과금·외부발신·시크릿 파괴는 사전 확인 유지.
+- [FORGE 개발 에이전트](forge_agent.md) — ZARVIS 제3 기둥(개발·구축). 세계 최고 풀스택 바이브코딩(웹앱·iOS·안드로이드·Vercel·GitHub). 머스크·나발·베조스 사고 OS. 2026-06-05 구축.
+- 자비스 시스템은 사용자 글로벌 CLAUDE.md(C:\Users\user\.claude\CLAUDE.md)에도 동일하게 설치되어 있어 모든 Claude Code 세션(Cowork 포함)에서 자동 작동한다. Chat 환경은 별도 Custom Instructions 설치 필요 (가이드: Downloads\Jarvis_ClaudeChat_CustomInstructions.md).
+- [EIDON AI 프로젝트](bestcareview_hub_project.md) — D:\nowcar-platform Next.js 플랫폼 'EIDON AI·자동차 찐 매니아들의 성지'(내부 대시보드+외부 커뮤니티+해리슨 챗봇+유튜브 실시간연동). 도메인 eidon.ai.kr(가비아). 미배포·비공개 예정.
+- [Real-ESRGAN 업스케일 도구](realesrgan_tool.md) — 이미지 AI 고해상도화. D:\tools\realesrgan, GPU(RTX3080) 가속. 한글경로는 인라인 실행 필수.
+- [ComfyUI + Wan2.1 설치](comfyui_wan21_install.md) — D:\ComfyUI git clone 설치. 쇼츠용 image→video(Wan2.1 I2V 14B fp8). venv py3.12+cu128, RTX3080. 노드+모델 전수 검증. 2026-06-23 IPAdapter/올인원(VFI·업스케일·오디오)/클레이LoRA/ZETVIS 클라이언트(D:\ComfyUI\zetvis) 증설. FORGE.
+- [ComfyUI xAI 키](comfyui_xai_key.md) — D:\comfyui-xai-api-key.txt (xai-... 84자). ComfyUI 쇼츠 베이스 이미지 생성용(Grok). 런타임 파일 해석, 값 비노출. 대표님 직접 과금.
+- [OpenClaw Discord JARVIS 봇](openclaw_discord_jarvis.md) — OpenClaw 셀프호스팅 에이전트를 Discord 봇 @JARVIS로 구동. 자비스 인격 이식 완료, 서브에이전트 스킬화는 설계 단계(D:\openclaw\jarvis-stage2-design.md).
+- [애드오토 숏폼 포맷](edauto_shortform_format.md) — 신차 특장점=꿀팁형, 신차 이슈=군림보 스타일. 2026-06-17 지시.
+- [차타고가자 숏폼 포맷](chatago_shortform_format.md) — 기존차 장단점형 + 신차구매 유도 후킹형. 자체 유입 독립 채널. 2026-06-17 지시.
+- [페르소나 개명 ZARVIS/EBA](persona_rename_zarvis_eba.md) — 2026-06-21 JARVIS→ZARVIS, EIDON→EBA. 단 스킬 ID·봇 @JARVIS/@EIDON·플랫폼 EIDON AI·경로/슬러그는 의도적 보존.
+- [QUANT 암호화폐 자동매매 플랫폼](quant_platform_project.md) — D:\quant 개인용 Binance 자동매매(실거래). pnpm 모노레포(core+engine+dashboard). Phase 0~1 완료(드라이런 검증). FORGE 구축.
+- [PULSE 사운드 에이전트 + API키 전략](pulse_apikey_strategy.md) — PULSE=ElevenLabs 사운드(내레이션 TTS·BGM·SFX) 에이전트. 2026-06-23 user 머신에도 pulse-agent 스킬 구축 완료(HARRISON 7번째 서브). 키 등록 완료(키링 ②, Creator 플랜 12.9만 크레딧, 실호출 검증). 키는 B안(계층적 Resolver).
+- [애드오토 베뉴 내레이터 복제 보이스](adauto_venue_voiceclone.md) — 2026-06-23 원본 성우 ElevenLabs IVC 복제(채택 HiFi voice_id SFCuti3IeQLQZycJiBy0). 끊김 공백에 빠진 대사 AI 채움 작업용. multilingual_v2 권장.
+- [나우카 클론 보이스](nowca_voiceclone.md) — 2026-06-26 나우카 내레이터 IVC. ★채택 HiFi voice_id vyGqsHyAP3XZVZaKcO0K(그랜저+베뉴0001+0003+0002 ~6.7분 클린 합본). 구 클론 Zt9QNKOnMfw6o52fxIzt(40초). 산출 아반떼 풀체인지 내레이션(HiFi/구 2종).
+- [JAuthor 문체 에이전트](jauthor_agent.md) — 수필가 장승훈 작가 문체 학습·이식 신규 에이전트(2026-06-23 창설). 따뜻·성찰적 에세이 문체로 집필/윤문/내레이션 각색/문체 코칭. 스킬 jauthor, CLAUDE.md 라우팅 등재.
+- [카잇슈 채널 + 로컬 영상 파이프라인](kaitssue_video_pipeline.md) — 카잇슈=자동차 이슈 채널(중립 분석형). 디자인 보이스 voice_id zMYOaEDvYrrS1avd88M9(30대 남저음 영업톤). ElevenLabs REST + ffmpeg(Gyan, 풀경로) 켄번스 슬라이드로 5분 롱폼 로컬 제작. concat은 UTF-8 no-BOM 필수, Remove-Item 가드 우회.
+- [나우카 번호판 사실 정정](nowca_license_plate_fact.md) — 2026-06-29 대표님 정정. 장기렌트 영업용 번호판(허·하·호)은 인수 후에도 변경 불가. 영업 스크립트·콘텐츠에 반영. 신입매뉴얼 v2 + sales-manual.ts 정정 완료.
+- [신입 영업매뉴얼 v2](nowca_license_plate_fact.md) 관련: D:\1. 나우카\나우카_영업매뉴얼_v2_신입온보딩.pdf(24p), 원본 MD는 nowcar-platform/docs/. Ver.1.0 기반 신입 온보딩 재구성(쉬운말+선배찬스+2주 로드맵).
+- [나우카 부가세·인바운드 사실](nowca_vat_inbound_facts.md) — 2026-06-30 정정. ①승용차는 부가세 매입공제 불가(9인승↑·화물·경차만), 장기렌트 진짜 무기는 비용처리. ②나우카는 인바운드·비대면 위주, 외부영업 최소. 신입매뉴얼 v2 + sales-manual.ts 부가세 17곳 모두 정정 완료(2026-06-30).
+- [CARVALUE 플랫폼](carvalue_project.md) — D:\carvalue 종합 자동차 라이프 플랫폼(홈/투표/커뮤니티/내차/프로필). Next.js16+Supabase(ref zukjeitiyetamxuoxdes, 월$10), 19테이블·포인트 DB함수·A/B투표. 기획문서 docs/. 구 Expo 시세앱은 carvalue_expo_backup으로 폐기. ⚠️대시보드: 익명로그인 OFF 필요. FORGE 2026-06-24.
+- [COINS·COINCLOSER 에이전트](coins_agent.md) — 2026-07-06 신설. MONEY 축 산하 코인 차트분석(COINS, ORCA교재 5장 TA 지식+Remotion 영상)+합법 세일즈(COINCLOSER, 유사투자자문업 기준). ⚠️리딩방식 부당권유 기법(최면언어·미끼·타사차단·수익보장)은 방화벽 처리, 향후 유지.

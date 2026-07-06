@@ -1,0 +1,19 @@
+{
+  "brand": "ZETVIS",
+  "edition": "Codex",
+  "installed_at": "2026-07-06",
+  "source_bundle": "D:\ZETVIS\codex-install",
+  "agents_md": "~/.codex/AGENTS.md",
+  "backup": "~/.codex/AGENTS.md.bak-20260706",
+  "skills_count": 25,
+  "memory_count": 34,
+  "axes": {
+    "ZARVIS": ["billionaire-mind"],
+    "HARRISON": ["harrison","spark-agent","reel-agent","pulse-agent","stage-agent","radar-agent","echo-agent","boost-agent","frame-agent","closer-agent","beacon-agent","aegis-agent"],
+    "FORGE": ["forge","remotion-video","human-edit"],
+    "EBA": ["eidon-core","eidon-architecture","eidon-memory","eidon-ethics","eidon-agents","psycho-reprogrammer"],
+    "MONEY": ["coins","coincloser"],
+    "JAuthor": ["jauthor"]
+  },
+  "notes": "CLAUDE.md->AGENTS.md ported. anthropic-skills: prefix stripped. Skill IDs preserved (eidon-*, jarvis slugs)."
+}

@@ -11,3 +11,28 @@ Thumbs.db
 .claude/todos/
 .claude/statsig/
 .claude/settings.local.json
+
+# Secrets / local credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*apikey*.txt
+*api-key*.txt
+*secret*.txt
+*.secret
+auth.json
+credentials.json
+token.json
+
+# Local databases and runtime state
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+logs/
+sessions/
+cache/
+tmp/
