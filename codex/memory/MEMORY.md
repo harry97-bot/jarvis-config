@@ -34,4 +34,4 @@
 - [신입 영업매뉴얼 v2](nowca_license_plate_fact.md) 관련: D:\1. 나우카\나우카_영업매뉴얼_v2_신입온보딩.pdf(24p), 원본 MD는 nowcar-platform/docs/. Ver.1.0 기반 신입 온보딩 재구성(쉬운말+선배찬스+2주 로드맵).
 - [나우카 부가세·인바운드 사실](nowca_vat_inbound_facts.md) — 2026-06-30 정정. ①승용차는 부가세 매입공제 불가(9인승↑·화물·경차만), 장기렌트 진짜 무기는 비용처리. ②나우카는 인바운드·비대면 위주, 외부영업 최소. 신입매뉴얼 v2 + sales-manual.ts 부가세 17곳 모두 정정 완료(2026-06-30).
 - [CARVALUE 플랫폼](carvalue_project.md) — D:\carvalue 종합 자동차 라이프 플랫폼(홈/투표/커뮤니티/내차/프로필). Next.js16+Supabase(ref zukjeitiyetamxuoxdes, 월$10), 19테이블·포인트 DB함수·A/B투표. 기획문서 docs/. 구 Expo 시세앱은 carvalue_expo_backup으로 폐기. ⚠️대시보드: 익명로그인 OFF 필요. FORGE 2026-06-24.
-- [COINS·COINCLOSER 에이전트](coins_agent.md) — 2026-07-06 신설. MONEY 축 산하 코인 차트분석(COINS, ORCA교재 5장 TA 지식+Remotion 영상)+합법 세일즈(COINCLOSER, 유사투자자문업 기준). ⚠️리딩방식 부당권유 기법(최면언어·미끼·타사차단·수익보장)은 방화벽 처리, 향후 유지.
+- [COINS·NEWS·COINCLOSER 에이전트](coins_agent.md) — MONEY 축 산하 코인 도메인 3종. COINS(차트분석, ORCA교재 5장 TA+Remotion 영상)+NEWS(2026-07-07 신설, 금리·거시·나스닥·DXY·코인뉴스 수집=뉴스30% 담당, 상관관계 렌즈+교차검증)+COINCLOSER(합법 세일즈, 유사투자자문업 기준). ⚠️리딩식 부당권유 기법(최면언어·미끼·타사차단·수익보장)은 방화벽, 향후 유지.
