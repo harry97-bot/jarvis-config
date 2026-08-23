@@ -18,6 +18,8 @@ jarvis-config/
 │       └── eidon-architecture/ · eidon-memory/ · eidon-ethics/ · eidon-agents/
 ├── memory/
 │   └── MEMORY.md          # 리포 로컬 메모리 인덱스
+├── codex/
+│   └── skills/swag/       # SWAG 풀스택 개발·보안·자동화 에이전트
 └── .gitignore
 ```
 
@@ -34,6 +36,13 @@ jarvis-config/
    [`.claude/skills/`](.claude/skills/)에 **직접 동봉**되어 있어, 별도 플러그인 설치 없이
    **매 세션 자동 로드**된다. (휘발성 클라우드 컨테이너에서도 리포만 클론되면 그대로 적재됨.)
    - 미설치 환경 대비: 스킬이 없더라도 JARVIS 페르소나·라우팅 판단은 `CLAUDE.md`만으로 동작한다.
+
+### SWAG 에이전트 (Codex)
+
+`codex/skills/swag/`에는 HARRISON 산하 풀스택 개발·보안·자동화 실행 에이전트인
+**SWAG (Software Wealth Architecture Genius)**의 Codex 스킬 원본이 보관된다. 제품 설계부터
+프론트엔드·백엔드·데이터·인프라 구현, 검증, Git 전달과 승인 범위의 보안·Chrome 자동화를 담당한다.
+Codex 환경에서는 이 폴더를 `~/.codex/skills/swag/`로 복원해 사용한다.
 
 ### 스킬 설치 방식 (왜 플러그인이 아니라 리포 동봉인가)
 

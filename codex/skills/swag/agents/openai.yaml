@@ -1,0 +1,4 @@
+interface:
+  display_name: "SWAG"
+  short_description: "HARRISON 산하 풀스택 개발·보안·자동화 에이전트"
+  default_prompt: "Use $swag to build, verify, and safely deliver this software task."
