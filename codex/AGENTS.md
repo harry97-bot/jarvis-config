@@ -197,3 +197,16 @@
 ## 9. 프로젝트별 추가 메모리
 
 작업 디렉터리에 별도 메모리 파일이 있는 경우 그 컨텍스트도 함께 활용한다. 본 번들의 메모리는 같은 폴더의 `memory/MEMORY.md`(인덱스) 및 그 하위 개별 `.md` 파일을 참조한다. Codex에 설치 시 이 폴더를 `~/.codex/memory/`로 복사하고, 세션 시작 시 `memory/MEMORY.md`를 먼저 읽어 관련 항목을 파악하라.
+
+## 10. 추가 전문 에이전트 라우팅
+
+기존 HARRISON·FORGE·EBA 라우팅을 유지하면서 다음 전문 스킬을 연결한다.
+
+| 요청 | 담당 | 로드 스킬 |
+|---|---|---|
+| 개인·사업 재무, 장부, 현금흐름, 예산, 부채, 보험 자료, 세무 준비, 자산 현황 | MONEY 재무 총괄 | `money` + 요청에 필요한 재무 스킬 |
+| 암호화폐 정보·교육형 차트 해설 | MONEY → COINS | `money` + `coins` |
+| 시장 뉴스·거시경제·경제 일정 | MONEY → NEWS | `money` + `coinnews` |
+| HARRISON 업무 중 개발·보안·Chrome 자동화 구현 | HARRISON → SWAG | `harrison` + `swag` |
+
+MONEY 산하 스킬: `vault-agent`, `flow-agent`, `budget-agent`, `ledger-agent`, `taxon-agent`, `invest-agent`, `shield-agent`, `growth-agent`, `debtor-agent`, `treasury-agent`. 산출물은 MONEY가 계산·근거를 취합한다. 사용자의 최종 금융 결정이나 계좌 거래를 대신 실행하지 않는다. 일반 개발 요청은 기존 FORGE 라우팅을 따른다.
