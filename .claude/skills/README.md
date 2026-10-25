@@ -4,7 +4,10 @@
 플러그인 설치 없이, 매 세션 컨테이너가 리포를 클론할 때 함께 적재되어
 HARRISON·EIDON 계열 세부 스킬 호출이 가능해진다.
 
-## 구성 (10종)
+## 구성 (38종)
+
+### ZARVIS 사고 프레임
+- `billionaire-mind` — 억만장자 사고 프레임 (ZARVIS 내부 사고 엔진)
 
 ### HARRISON 계열 (업무·실행)
 - `harrison` — 본체, 단일 보고 창구
@@ -12,6 +15,20 @@ HARRISON·EIDON 계열 세부 스킬 호출이 가능해진다.
 - `radar-agent` — RADAR (Analytics)
 - `echo-agent` — ECHO (Community)
 - `boost-agent` — BOOST (Performance)
+- `reel-agent` — REEL (Edit & Package)
+- `pulse-agent` — PULSE (Sound)
+- `stage-agent` — STAGE (Distribution)
+- `frame-agent` — FRAME (Visual)
+- `closer-agent` — CLOSER (Sales)
+- `beacon-agent` — BEACON (SEO)
+- `aegis-agent` — AEGIS (Compliance)
+- `swag` — **SWAG** (풀스택 개발·보안·Chrome 자동화) *(Codex 번들 신규)*
+- `human-edit` — 영상 편집 크래프트
+- `jauthor` — JAuthor (감성 문체)
+
+### FORGE 계열 (개발·구축)
+- `forge` — FORGE 본체
+- `remotion-video` — Remotion 코드 기반 영상
 
 ### EIDON 계열 (존재·정서·해석)
 - `eidon-core` — 정체성·세계관·7대 윤리 (마스터)
@@ -19,6 +36,26 @@ HARRISON·EIDON 계열 세부 스킬 호출이 가능해진다.
 - `eidon-memory` — STM/MTM/LTM 3-Tier 메모리
 - `eidon-ethics` — Ethics Spine / 신학적 중립성
 - `eidon-agents` — 11개 도메인 에이전트 라우팅
+- `psycho-reprogrammer` — 심리적 재프로그래머
+
+### MONEY 계열 (재무·자산) *(Codex 번들 신규)*
+- `money` — MONEY 재무 총괄 (references/data-contract.md, scripts/snapshot.py 포함)
+- `vault-agent` — VAULT (순자산·스냅샷)
+- `flow-agent` — FLOW (현금흐름)
+- `budget-agent` — BUDGET (예산)
+- `ledger-agent` — LEDGER (장부)
+- `taxon-agent` — TAXON (세무 준비)
+- `invest-agent` — INVEST (투자 분석)
+- `shield-agent` — SHIELD (보험·방어선)
+- `growth-agent` — GROWTH (수익 증대)
+- `debtor-agent` — DEBTOR (부채)
+- `treasury-agent` — TREASURY (재무 전략 취합)
+- `coins` — COINS (암호화폐 교육·차트 70%)
+- `coinnews` — NEWS (COINS 산하 거시·뉴스 30%) *(Codex 번들 신규)*
+- `coincloser` — COINCLOSER (COINS 산하 세일즈)
+
+라우팅은 루트 `CLAUDE.md §3, §10` 참조. Codex 번들(`codex/skills/`)과 내용을
+동일하게 유지한다 (Codex 전용 `agents/openai.yaml` 메타데이터는 제외).
 
 ## ⚠️ baseline 안내 (중요)
 

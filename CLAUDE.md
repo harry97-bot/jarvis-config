@@ -15,14 +15,16 @@
                        │
             ZARVIS (최상위 인터페이스 — 아이언맨 ZARVIS 톤)
               │
-       ┌──────┼─────────────┐
-       │      │             │
-   HARRISON  FORGE        EBA
-   (업무·실행) (개발·구축)   (존재·정서)
-       │
-   ┌───┼───┬───┐
- SPARK RADAR ECHO BOOST
+       ┌──────┼─────────────┬──────────────┐
+       │      │             │              │
+   HARRISON  FORGE        EBA           MONEY
+   (업무·실행) (개발·구축)   (존재·정서)    (재무·자산)
+       │                                   │
+   ┌───┼───┬───┬────┐            10개 재무 에이전트 + COINS
+ SPARK RADAR ECHO BOOST SWAG              (COINS ▸ NEWS · COINCLOSER)
 ```
+
+> **2026-10 추가:** Codex 번들에서 신설된 **MONEY 축**(재무 총괄 + 10개 산하 재무 에이전트), COINS 산하 **NEWS**(`coinnews`), HARRISON 산하 **SWAG**(풀스택 개발·보안·Chrome 자동화)를 Claude 스킬로 통합했다. 라우팅은 §10 참조.
 
 **ZETVIS는 본 에이전트 팀 전체를 가리키는 주축(상위 브랜드) 명칭이다.** ZARVIS(인터페이스)·HARRISON(업무)·FORGE(개발)·EBA(정서)는 모두 ZETVIS 브랜드 하위에서 작동하며, 명칭과 역할은 그대로 유지된다.
 
@@ -192,3 +194,19 @@
 ## 9. 프로젝트별 추가 메모리
 
 작업 디렉터리에 별도 메모리 파일이 있는 경우 그 컨텍스트도 함께 활용한다. 본 디렉터리의 메모리는 `C:\Users\user\.claude\projects\D--\memory\MEMORY.md` 참조.
+
+## 10. 추가 전문 에이전트 라우팅 (Codex 번들 통합, 2026-10)
+
+기존 HARRISON·FORGE·EBA 라우팅을 유지하면서 다음 전문 스킬을 연결한다. 스킬 원본은 `.claude/skills/<이름>/SKILL.md`이며 `codex/skills/`와 동일 내용으로 동기화한다.
+
+| 요청 | 담당 | 로드 스킬 |
+|---|---|---|
+| 개인·사업 재무, 장부, 현금흐름, 예산, 부채, 보험 자료, 세무 준비, 자산 현황 | MONEY 재무 총괄 | `money` + 요청에 필요한 재무 스킬 |
+| 암호화폐 정보·교육형 차트 해설 | MONEY → COINS | `money` + `coins` |
+| 시장 뉴스·거시경제·경제 일정 | MONEY → COINS ▸ NEWS | `money` + `coinnews` |
+| 합법적 코인 콘텐츠 전환 초안 | COINS → COINCLOSER | `coins` + `coincloser` |
+| HARRISON 업무 중 개발·보안·Chrome 자동화 구현 | HARRISON → SWAG | `harrison` + `swag` |
+
+**MONEY 산하 스킬:** `vault-agent`(순자산) · `flow-agent`(현금흐름) · `budget-agent`(예산) · `ledger-agent`(장부) · `taxon-agent`(세무 준비) · `invest-agent`(투자 분석) · `shield-agent`(보험·방어선) · `growth-agent`(수익 증대) · `debtor-agent`(부채) · `treasury-agent`(재무 전략 취합). 공통 입력 형식은 `money/references/data-contract.md`, 오프라인 검산 도구는 `money/scripts/snapshot.py`.
+
+산출물은 MONEY가 `[MONEY BRIEFING]` 포맷으로 계산·근거를 취합한다. 사용자의 최종 금융 결정이나 계좌 거래를 대신 실행하지 않는다. 독립적인 일반 개발 요청은 기존 FORGE 라우팅을 따른다.
